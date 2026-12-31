@@ -1,0 +1,6 @@
+{
+  "name": "NODOM — Plateforme sénégalaise de services et produits",
+  "description": "Acheter, trouver et faire réaliser au Sénégal. Plateforme complète connectant clients, artisans, vendeurs et administrateurs avec gestion des devis, commandes, paiements Wave/Orange Money et messagerie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
